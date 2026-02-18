@@ -15,53 +15,6 @@ Project ini menerapkan fitur:
 ✅ Login metadata logging
 ✅ Security audit trail
 
-📁 Struktur Project (NetBeans)
-LoginFormTugas
-│
-├── Web Pages
-│ ├── dashboard.jsp
-│ ├── login.jsp
-│ ├── register.jsp
-│ └── WEB-INF
-│ └── web.xml
-│
-├── Source Packages
-│ ├── config
-│ │ └── DBConnection.java
-│ │
-│ ├── controller
-│ │ ├── LoginController.java
-│ │ ├── LogoutController.java
-│ │ └── RegisterController.java
-│ │
-│ ├── exception
-│ │
-│ ├── filter
-│ │ └── AuthFilter.java
-│ │
-│ ├── model
-│ │ ├── User.java
-│ │ └── LoginAudit.java
-│ │
-│ ├── repository
-│ │ ├── UserRepository.java
-│ │ └── LoginAuditRepository.java
-│ │
-│ ├── repository.impl
-│ │ ├── UserRepositoryImpl.java
-│ │ └── LoginAuditRepositoryImpl.java
-│ │
-│ ├── service
-│ │ └── AuthService.java
-│ │
-│ ├── service.impl
-│ │ └── AuthServiceImpl.java
-│ │
-│ ├── security
-│ │
-│ └── util
-│ └── PasswordUtil.java
-🗄️ Setup Database MySQL
 
 Masuk ke MySQL lalu jalankan:
 CREATE DATABASE web_auth_db;
